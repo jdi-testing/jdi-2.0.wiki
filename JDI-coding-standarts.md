@@ -1,8 +1,8 @@
 <h2 id="s1-introduction">1 Introduction</h2>
 
-<p>This document serves as the <strong>complete</strong> definition of Google's coding standards for
+<p>This document serves as the <strong>complete</strong> definition of JDI's coding standards for
 source code in the Java&#8482; Programming Language. A Java source file is described as being <em>in
-Google Style</em> if and only if it adheres to the rules herein.</p>
+JDI Style</em> if and only if it adheres to the rules herein.</p>
 
 <p>Like other programming style guides, the issues covered span not only aesthetic issues of
 formatting, but other types of conventions or coding standards as well. However, this document
@@ -33,7 +33,7 @@ avoids giving <em>advice</em> that isn't clearly enforceable (whether by human o
 <h3 id="s1.2-guide-notes">1.2 Guide notes</h3>
 
 <p>Example code in this document is <strong>non-normative</strong>. That is, while the examples
-are in Google Style, they may not illustrate the <em>only</em> stylish way to represent the
+are in JDI Style, they may not illustrate the <em>only</em> stylish way to represent the
 code. Optional formatting choices made in examples should not be enforced as rules.</p>
 
 
@@ -376,7 +376,7 @@ without the need to line-wrap.</p>
 
 <ol>
   <li>When a line is broken at a <em>non-assignment</em> operator the break comes <em>before</em>
-  the symbol. (Note that this is not the same practice used in Google style for other languages,
+  the symbol. (Note that this is not the same practice used in JDI style for other languages,
   such as C++ and JavaScript.)
     <ul>
       <li>This also applies to the following "operator-like" symbols:
@@ -550,7 +550,7 @@ end of a line; it addresses only <em>interior</em> space.</p>
 practice of adding a variable number of additional spaces in your code with the goal of making
 certain tokens appear directly below certain other tokens on previous lines.</p>
 
-<p>This practice is permitted, but is <strong>never required</strong> by Google Style. It is not
+<p>This practice is permitted, but is <strong>never required</strong> by JDI Style. It is not
 even required to <em>maintain</em> horizontal alignment in places where it was already used.</p>
 
 <p>Here is an example without alignment, then using alignment:</p>
@@ -795,8 +795,8 @@ rather than <code class="badcode">3000000000l</code>.</p>
 underscores. Thus each valid identifier name is matched by the regular expression
 <code>\w+</code> .</p>
 
-<p>In Google Style, special prefixes or suffixes are <strong>not</strong> used. For example, these
-names are not Google Style: <code class="badcode">name_</code>, <code class="badcode">mName</code>,
+<p>In JDI Style, special prefixes or suffixes are <strong>not</strong> used. For example, these
+names are not JDI Style: <code class="badcode">name_</code>, <code class="badcode">mName</code>,
 <code class="badcode">s_name</code> and <code class="badcode">kName</code>.</p>
 
 <h3 id="s5.2-specific-identifier-names">5.2 Rules by identifier type</h3>
@@ -918,7 +918,7 @@ be styled as constants.</p>
 
 <p>Sometimes there is more than one reasonable way to convert an English phrase into camel case,
 such as when acronyms or unusual constructs like "IPv6" or "iOS" are present. To improve
-predictability, Google Style specifies the following (nearly) deterministic scheme.</p>
+predictability, JDI Style specifies the following (nearly) deterministic scheme.</p>
 
 <p>Beginning with the prose form of the name:</p>
 
